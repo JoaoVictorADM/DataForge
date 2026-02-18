@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{CA94D6D0-5261-4FA5-96D8-27D3A425DE3B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{D7CE6572-1D1A-4D2F-8E70-4456C36CA316}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataForge.Core", "src\DataForge.Core\DataForge.Core.csproj", "{44EAFFBF-8400-41DF-A702-BD0388AFC56C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataForge.Engine", "src\DataForge.Engine\DataForge.Engine.csproj", "{4FF7A2AF-E8DC-4C69-B006-E318C663E1C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataForge.Infrastructure", "src\DataForge.Infrastructure\DataForge.Infrastructure.csproj", "{3F881B8C-B1A2-4400-9E86-156EF9BBD51C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44EAFFBF-8400-41DF-A702-BD0388AFC56C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44EAFFBF-8400-41DF-A702-BD0388AFC56C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44EAFFBF-8400-41DF-A702-BD0388AFC56C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44EAFFBF-8400-41DF-A702-BD0388AFC56C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FF7A2AF-E8DC-4C69-B006-E318C663E1C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FF7A2AF-E8DC-4C69-B006-E318C663E1C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FF7A2AF-E8DC-4C69-B006-E318C663E1C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FF7A2AF-E8DC-4C69-B006-E318C663E1C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F881B8C-B1A2-4400-9E86-156EF9BBD51C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F881B8C-B1A2-4400-9E86-156EF9BBD51C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F881B8C-B1A2-4400-9E86-156EF9BBD51C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F881B8C-B1A2-4400-9E86-156EF9BBD51C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{44EAFFBF-8400-41DF-A702-BD0388AFC56C} = {CA94D6D0-5261-4FA5-96D8-27D3A425DE3B}
+		{4FF7A2AF-E8DC-4C69-B006-E318C663E1C4} = {CA94D6D0-5261-4FA5-96D8-27D3A425DE3B}
+		{3F881B8C-B1A2-4400-9E86-156EF9BBD51C} = {CA94D6D0-5261-4FA5-96D8-27D3A425DE3B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9A52C8CC-1130-4941-96FC-4EEA3051A280}
+	EndGlobalSection
+EndGlobal
