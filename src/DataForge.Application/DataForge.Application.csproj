@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\DataForge.Core\DataForge.Core.csproj" />
+    <ProjectReference Include="..\DataForge.Infrastructure\DataForge.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>
